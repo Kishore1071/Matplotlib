@@ -9,3 +9,4 @@
 - histogram - 10m
 - scatter - 5m
 - pie char - 5m
+- window styling - 10m
