@@ -3,6 +3,8 @@ import matplotlib.pyplot as plt
 x = [1, 2, 3, 4, 5]
 y = [10, 20, 100, 80, 50]
 
+plt.figure(figsize=(8, 7))
+
 plt.bar(x,y)
 
 plt.title("Mark Report")

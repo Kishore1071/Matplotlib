@@ -16,6 +16,19 @@
 
 - bar chart styling - 10m
 - histogram styling - 10m
-- scatter chart styling - 5m
-- pie chart styling - 20m
-- common styling - 15m
+- scatter chart styling - 10m
+- pie chart styling - 300m
+
+
+## Day 3
+
+- title styling - 5m
+- axis styling - 10m
+- legend styling - 10m
+- axis styling - 5m
+- report - 10m
+
+<!-- Statistical Charts [Violin and Error Bar] -->
+
+- box plot - 10m
+- Stem plot - 10m

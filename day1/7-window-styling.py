@@ -8,7 +8,8 @@ plt.figure(
     dpi=100,
     facecolor="lightyellow",
     edgecolor="green",
-    linewidth=10
+    linewidth=10,
+    layout="tight"
 )
 
 plt.plot(x, y)
