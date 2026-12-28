@@ -26,9 +26,17 @@
 - axis styling - 10m
 - legend styling - 10m
 - axis styling - 5m
-- report - 10m
+- report - 30m
 
-<!-- Statistical Charts [Violin and Error Bar] -->
 
-- box plot - 10m
-- Stem plot - 10m
+## Day 4
+
+- box plot with styling - 10m
+- Stem plot - 5m
+- violin plot - 5m
+- error bar chat - 10m
+- area chart - 5m
+- stacked area chart - 5m
+- Heatmap - 5m
+- subplots basics - 5m
+- object oriented subplotes - 10m

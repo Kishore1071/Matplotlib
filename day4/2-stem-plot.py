@@ -8,10 +8,13 @@ y = [10, 25, 15, -30, -20, -35]
 
 plt.stem(
     x, y,
-    linefmt='green',
+    linefmt='orange',
     markerfmt='ro',
-    basefmt='b-'
+    basefmt='b-',
+    label='Temperature'
 )
+
+plt.legend()
 
 plt.title("Basic Stem Plot")
 plt.xlabel("X Values")
